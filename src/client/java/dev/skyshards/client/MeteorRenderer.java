@@ -4,7 +4,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 
 import dev.skyshards.MeteorEntity;
 import dev.skyshards.ModContent;
-import org.joml.Quaternionf;
+import org.joml.Matrix4f;
 
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.renderer.entity.EntityRenderer;
@@ -43,7 +43,7 @@ public class MeteorRenderer extends EntityRenderer<MeteorEntity, MeteorRenderer.
 	public void submit(State state, PoseStack pose, SubmitNodeCollector collector, CameraRenderState camera) {
 		pose.pushPose();
 		pose.translate(0, 0.6f, 0);
-		pose.mulPose(new Quaternionf().rotationXYZ(state.ageInTicks * 0.21f, state.ageInTicks * 0.13f, state.ageInTicks * 0.17f));
+		pose.mulPose(new Matrix4f().rotationXYZ(state.ageInTicks * 0.21f, state.ageInTicks * 0.13f, state.ageInTicks * 0.17f));
 		pose.scale(state.scale, state.scale, state.scale);
 		state.item.submit(pose, collector, FULL_BRIGHT, OverlayTexture.NO_OVERLAY, state.outlineColor);
 		pose.popPose();

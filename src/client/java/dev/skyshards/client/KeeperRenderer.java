@@ -4,7 +4,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 
 import dev.skyshards.KeeperEntity;
 import dev.skyshards.SkyShards;
-import org.joml.Quaternionf;
+import org.joml.Matrix4f;
 
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.renderer.entity.EntityRenderer;
@@ -71,7 +71,7 @@ public class KeeperRenderer extends EntityRenderer<KeeperEntity, KeeperRenderer.
 	@Override
 	public void submit(State s, PoseStack pose, SubmitNodeCollector collector, CameraRenderState camera) {
 		pose.pushPose();
-		pose.mulPose(new Quaternionf().rotationY((180 - s.yaw) * Mth.DEG_TO_RAD));
+		pose.mulPose(new Matrix4f().rotationY((180 - s.yaw) * Mth.DEG_TO_RAD));
 		int overlay = OverlayTexture.pack(OverlayTexture.u(0), OverlayTexture.v(s.hurt || s.death > 0));
 		float age = s.ageInTicks, spread = s.death * 0.12f;
 		for (Part part : PARTS) {
@@ -131,7 +131,7 @@ public class KeeperRenderer extends EntityRenderer<KeeperEntity, KeeperRenderer.
 			}
 			pose.pushPose();
 			pose.translate(x, y, z);
-			pose.mulPose(new Quaternionf().rotationZYX(rz, ry, rx));
+			pose.mulPose(new Matrix4f().rotationZYX(rz, ry, rx));
 			s.parts[part.ordinal()].submit(pose, collector, s.lightCoords, overlay, s.outlineColor);
 			pose.popPose();
 		}
