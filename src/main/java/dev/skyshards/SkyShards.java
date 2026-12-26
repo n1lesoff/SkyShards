@@ -57,7 +57,7 @@ public class SkyShards implements ModInitializer {
 			.mapToObj(i -> Filterable.passThrough((Component) Component.translatable("journal.skyshards." + i))).toList();
 		book.set(DataComponents.WRITTEN_BOOK_CONTENT, new WrittenBookContent(Filterable.passThrough("Sky Shards"), "***", 0, pages, true));
 		book.set(DataComponents.CUSTOM_NAME, Component.translatable("journal.skyshards.title").withStyle(s -> s.withItalic(false)));
-		if (!player.addItem(book)) player.drop(book, false);
+		if (!player.addItem(book)) player.spawnAtLocation(player.level(), book);
 	}
 
 	/** @return true, если достижение получено впервые */
