@@ -52,7 +52,7 @@ public class StoryTest implements FabricClientGameTest {
 		});
 		try (TestSingleplayerContext world = context.worldBuilder().create()) {
 			TestServerContext server = world.getServer();
-			world.getConnection().waitForChunksRender();
+			context.waitTicks(100);
 			server.runCommand("gamemode creative @p");
 			server.runCommand("time set 18000");
 			server.runCommand("effect give @p night_vision infinite 0 true");

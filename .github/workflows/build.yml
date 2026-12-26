@@ -30,14 +30,15 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri mesa-vulkan-drivers >/dev/null
           xvfb-run -a -s "-screen 0 1280x720x24" gradle runClientGameTest --console=plain
-      - uses: actions/upload-artifact@v4
+      - name: Скриншоты и jar в ветку ci-results
         if: always()
-        with:
-          name: screenshots
-          path: |
-            build/run/**/screenshots/**
-            build/run/**/logs/latest.log
-            build/run/**/crash-reports/**
+        run: |
+          mkdir /tmp/out && cd /tmp/out
+          find "$GITHUB_WORKSPACE/build/run" "$GITHUB_WORKSPACE/run" -path '*screenshots*' -name '*.png' -exec cp {} . \; || true
+          cp $(ls "$GITHUB_WORKSPACE"/build/libs/*.jar | grep -v sources) . || true
+          git init -q -b ci-results && git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Результаты сборки $GITHUB_SHA" --allow-empty
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" ci-results
       - name: Релиз
         if: startsWith(github.ref, 'refs/tags/v')
         env: { GH_TOKEN: '${{ github.token }}' }
