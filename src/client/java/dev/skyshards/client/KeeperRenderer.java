@@ -26,14 +26,24 @@ public class KeeperRenderer extends EntityRenderer<KeeperEntity, KeeperRenderer.
 		HEAD("keeper_head", 0, 4.875f, -0.125f), TORSO("keeper_torso", 0, 3.125f, 0), ARM_L("keeper_arm_l", -1.625f, 3.4688f, 0), ARM_R("keeper_arm_r", 1.625f, 3.4688f, 0),
 		FIST_L("keeper_fist_l", -1.875f, 1.5f, -0.1875f), FIST_R("keeper_fist_r", 1.875f, 1.5f, -0.1875f), TAIL("keeper_tail", 0, 1.375f, 0.125f), HALO("keeper_halo", 0, 4.875f, 0.6875f);
 
-		final ItemStack stack = new ItemStack(Items.STICK);
+		private final String model;
+		private ItemStack stack;
 		final float x, y, z;
 
 		Part(String model, float x, float y, float z) {
-			stack.set(DataComponents.ITEM_MODEL, SkyShards.id(model));
+			this.model = model;
 			this.x = x;
 			this.y = y;
 			this.z = z;
+		}
+
+		/** Создаётся при первой отрисовке: при загрузке ресурсов предметы ещё не готовы. */
+		ItemStack stack() {
+			if (stack == null) {
+				stack = new ItemStack(Items.STICK);
+				stack.set(DataComponents.ITEM_MODEL, SkyShards.id(model));
+			}
+			return stack;
 		}
 	}
 
@@ -60,7 +70,7 @@ public class KeeperRenderer extends EntityRenderer<KeeperEntity, KeeperRenderer.
 		state.time = entity.attackTime + partial;
 		state.hurt = entity.hurtTime > 0;
 		state.death = entity.deathTime > 0 ? entity.deathTime + partial : 0;
-		for (Part part : PARTS) models.updateForNonLiving(state.parts[part.ordinal()], part.stack, ItemDisplayContext.NONE, entity);
+		for (Part part : PARTS) models.updateForNonLiving(state.parts[part.ordinal()], part.stack(), ItemDisplayContext.NONE, entity);
 	}
 
 	private static float ramp(float t, float from, float to) {

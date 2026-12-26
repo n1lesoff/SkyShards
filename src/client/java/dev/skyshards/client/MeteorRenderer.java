@@ -20,7 +20,7 @@ import net.minecraft.world.item.ItemStack;
 public class MeteorRenderer extends EntityRenderer<MeteorEntity, MeteorRenderer.State> {
 	private static final int FULL_BRIGHT = 0xF000F0;
 	private final ItemModelResolver models;
-	private final ItemStack rock = new ItemStack(ModContent.METEORITE_ITEM);
+	private ItemStack rock; // создаётся при первой отрисовке: при загрузке ресурсов предметы ещё не готовы
 
 	public MeteorRenderer(EntityRendererProvider.Context context) {
 		super(context);
@@ -36,6 +36,7 @@ public class MeteorRenderer extends EntityRenderer<MeteorEntity, MeteorRenderer.
 	public void extractRenderState(MeteorEntity entity, State state, float partial) {
 		super.extractRenderState(entity, state, partial);
 		state.scale = entity.isSmall() ? 0.7f : 2.6f;
+		if (rock == null) rock = new ItemStack(ModContent.METEORITE_ITEM);
 		models.updateForNonLiving(state.item, rock, ItemDisplayContext.NONE, entity);
 	}
 
