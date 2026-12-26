@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "arsenal:gun_barrel",
+    "I": "minecraft:iron_ingot",
+    "s": "minecraft:stick",
+    "M": "arsenal:gun_mechanism"
+  },
+  "pattern": [
+    "BM",
+    "Is"
+  ],
+  "result": {
+    "id": "arsenal:thunder"
+  }
+}

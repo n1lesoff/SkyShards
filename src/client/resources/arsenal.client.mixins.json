@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.arsenal.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "HandsMixin",
+    "CameraMixin",
+    "TurnMixin",
+    "UseMixin",
+    "PoseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

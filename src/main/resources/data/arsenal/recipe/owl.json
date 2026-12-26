@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "arsenal:gun_barrel",
+    "I": "minecraft:iron_ingot",
+    "M": "arsenal:gun_mechanism",
+    "b": "minecraft:iron_block"
+  },
+  "pattern": [
+    "BbM",
+    " bI"
+  ],
+  "result": {
+    "id": "arsenal:owl"
+  }
+}

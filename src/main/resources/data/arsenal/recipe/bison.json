@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "arsenal:gun_stock",
+    "B": "arsenal:gun_barrel",
+    "M": "arsenal:gun_mechanism",
+    "w": "#minecraft:planks"
+  },
+  "pattern": [
+    "BMS",
+    "w  "
+  ],
+  "result": {
+    "id": "arsenal:bison"
+  }
+}

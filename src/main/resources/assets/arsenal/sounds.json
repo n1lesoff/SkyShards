@@ -1,0 +1,401 @@
+{
+  "boar_bolt": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:boar_bolt"
+      }
+    ]
+  },
+  "boar_in": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:boar_in"
+      }
+    ]
+  },
+  "boar_out": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:boar_out"
+      }
+    ]
+  },
+  "bolt_cycle": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:bolt_cycle"
+      }
+    ]
+  },
+  "bounce": {
+    "subtitle": "subtitles.arsenal.effect",
+    "sounds": [
+      {
+        "name": "arsenal:bounce"
+      }
+    ]
+  },
+  "break_close": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:break_close"
+      }
+    ]
+  },
+  "break_open": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:break_open"
+      }
+    ]
+  },
+  "cylinder_close": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:cylinder_close"
+      }
+    ]
+  },
+  "cylinder_load": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:cylinder_load"
+      }
+    ]
+  },
+  "cylinder_open": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:cylinder_open"
+      }
+    ]
+  },
+  "dry": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:dry"
+      }
+    ]
+  },
+  "explosion": {
+    "subtitle": "subtitles.arsenal.explosion",
+    "sounds": [
+      {
+        "name": "arsenal:explosion",
+        "volume": 1.0
+      }
+    ]
+  },
+  "flashbang": {
+    "subtitle": "subtitles.arsenal.explosion",
+    "sounds": [
+      {
+        "name": "arsenal:flashbang"
+      }
+    ]
+  },
+  "hit": {
+    "sounds": [
+      {
+        "name": "arsenal:hit"
+      }
+    ]
+  },
+  "ignite": {
+    "subtitle": "subtitles.arsenal.effect",
+    "sounds": [
+      {
+        "name": "arsenal:ignite"
+      }
+    ]
+  },
+  "kill": {
+    "sounds": [
+      {
+        "name": "arsenal:kill"
+      }
+    ]
+  },
+  "pin": {
+    "subtitle": "subtitles.arsenal.effect",
+    "sounds": [
+      {
+        "name": "arsenal:pin"
+      }
+    ]
+  },
+  "pistol_in": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:pistol_in"
+      }
+    ]
+  },
+  "pistol_out": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:pistol_out"
+      }
+    ]
+  },
+  "pistol_slide": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:pistol_slide"
+      }
+    ]
+  },
+  "pump": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:pump"
+      }
+    ]
+  },
+  "rifle_bolt": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:rifle_bolt"
+      }
+    ]
+  },
+  "rifle_in": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:rifle_in"
+      }
+    ]
+  },
+  "rifle_out": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:rifle_out"
+      }
+    ]
+  },
+  "ringing": {
+    "sounds": [
+      {
+        "name": "arsenal:ringing"
+      }
+    ]
+  },
+  "rocket_fly": {
+    "subtitle": "subtitles.arsenal.effect",
+    "sounds": [
+      {
+        "name": "arsenal:rocket_fly"
+      }
+    ]
+  },
+  "shell_in": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:shell_in"
+      }
+    ]
+  },
+  "shot_bison": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_bison",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_blizzard": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_blizzard",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_boar": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_boar",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_dragonfly": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_dragonfly",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_duplet": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_duplet",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_flare": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_flare",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_hawk": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_hawk",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_mammoth": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_mammoth",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_manul": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_manul",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_mosquito": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_mosquito",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_owl": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_owl",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_porcupine": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_porcupine",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_ram": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_ram",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_ranger": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_ranger",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_sledge": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_sledge",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_sparrow": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_sparrow",
+        "volume": 1.0
+      }
+    ]
+  },
+  "shot_thunder": {
+    "subtitle": "subtitles.arsenal.shot",
+    "sounds": [
+      {
+        "name": "arsenal:shot_thunder",
+        "volume": 1.0
+      }
+    ]
+  },
+  "smoke": {
+    "subtitle": "subtitles.arsenal.effect",
+    "sounds": [
+      {
+        "name": "arsenal:smoke"
+      }
+    ]
+  },
+  "sniper_in": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:sniper_in"
+      }
+    ]
+  },
+  "sniper_out": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:sniper_out"
+      }
+    ]
+  },
+  "tube_load": {
+    "subtitle": "subtitles.arsenal.reload",
+    "sounds": [
+      {
+        "name": "arsenal:tube_load"
+      }
+    ]
+  }
+}

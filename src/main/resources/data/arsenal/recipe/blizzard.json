@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "arsenal:gun_barrel",
+    "I": "minecraft:iron_ingot",
+    "M": "arsenal:gun_mechanism",
+    "S": "arsenal:gun_stock",
+    "b": "minecraft:iron_block"
+  },
+  "pattern": [
+    "BbM",
+    "IbS"
+  ],
+  "result": {
+    "id": "arsenal:blizzard"
+  }
+}

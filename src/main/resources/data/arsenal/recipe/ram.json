@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "arsenal:gun_barrel",
+    "b": "minecraft:iron_block",
+    "M": "arsenal:gun_mechanism",
+    "w": "#minecraft:planks"
+  },
+  "pattern": [
+    "bBb",
+    "wM "
+  ],
+  "result": {
+    "id": "arsenal:ram"
+  }
+}

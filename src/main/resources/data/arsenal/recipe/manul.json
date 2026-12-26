@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "arsenal:gun_barrel",
+    "r": "minecraft:redstone",
+    "I": "minecraft:iron_ingot",
+    "M": "arsenal:gun_mechanism",
+    "S": "arsenal:gun_stock"
+  },
+  "pattern": [
+    "BMS",
+    "rI "
+  ],
+  "result": {
+    "id": "arsenal:manul"
+  }
+}

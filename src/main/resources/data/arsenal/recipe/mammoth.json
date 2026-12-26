@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "n": "minecraft:netherite_scrap",
+    "B": "arsenal:gun_barrel",
+    "d": "minecraft:diamond",
+    "p": "minecraft:spyglass",
+    "M": "arsenal:gun_mechanism",
+    "S": "arsenal:gun_stock",
+    "b": "minecraft:iron_block"
+  },
+  "pattern": [
+    "npn",
+    "BMS",
+    "bdb"
+  ],
+  "result": {
+    "id": "arsenal:mammoth"
+  }
+}

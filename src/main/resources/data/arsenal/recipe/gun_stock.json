@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "W": "#minecraft:planks",
+    "L": "minecraft:leather"
+  },
+  "pattern": [
+    "WWW",
+    " WL"
+  ],
+  "result": {
+    "id": "arsenal:gun_stock"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "arsenal:gun_barrel",
+    "g": "minecraft:gold_ingot",
+    "M": "arsenal:gun_mechanism"
+  },
+  "pattern": [
+    "BM",
+    " g"
+  ],
+  "result": {
+    "id": "arsenal:sledge"
+  }
+}

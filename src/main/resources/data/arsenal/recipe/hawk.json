@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "arsenal:gun_barrel",
+    "d": "minecraft:diamond",
+    "p": "minecraft:spyglass",
+    "M": "arsenal:gun_mechanism",
+    "S": "arsenal:gun_stock"
+  },
+  "pattern": [
+    " p ",
+    "BMS",
+    " d "
+  ],
+  "result": {
+    "id": "arsenal:hawk"
+  }
+}

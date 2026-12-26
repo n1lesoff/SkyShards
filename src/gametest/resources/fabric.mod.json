@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "arsenal-test",
+  "version": "1.0.0",
+  "name": "Arsenal tests",
+  "environment": "*",
+  "entrypoints": { "fabric-client-gametest": ["dev.arsenal.test.RangeTest"] },
+  "depends": { "arsenal": "*" }
+}

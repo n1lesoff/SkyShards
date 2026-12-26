@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "arsenal:gun_stock",
+    "B": "arsenal:gun_barrel",
+    "p": "minecraft:spyglass",
+    "M": "arsenal:gun_mechanism"
+  },
+  "pattern": [
+    " p ",
+    "BMS"
+  ],
+  "result": {
+    "id": "arsenal:ranger"
+  }
+}

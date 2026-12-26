@@ -1,1 +1,33 @@
-{"schemaVersion":1,"id":"arsenal","version":"0.0.1","environment":"*"}
+{
+  "schemaVersion": 1,
+  "id": "arsenal",
+  "version": "${version}",
+  "name": "Арсенал",
+  "description": "Огнестрельное оружие, гранаты и ракеты: 17 стволов, прицеливание, отдача и перезарядка.",
+  "authors": [
+    "n1lesoff"
+  ],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/arsenal/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.arsenal.Arsenal"
+    ],
+    "client": [
+      "dev.arsenal.client.ArsenalClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "arsenal.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

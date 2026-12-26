@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "arsenal:gun_barrel",
+    "M": "arsenal:gun_mechanism",
+    "r": "minecraft:redstone",
+    "b": "minecraft:iron_block"
+  },
+  "pattern": [
+    "BbB",
+    "BMB",
+    "brb"
+  ],
+  "result": {
+    "id": "arsenal:porcupine"
+  }
+}

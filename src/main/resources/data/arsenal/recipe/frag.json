@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:gunpowder"
+  },
+  "pattern": [
+    " N ",
+    "IGI",
+    " I "
+  ],
+  "result": {
+    "id": "arsenal:frag",
+    "count": 3
+  }
+}

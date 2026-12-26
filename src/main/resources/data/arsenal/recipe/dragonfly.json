@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "arsenal:gun_stock",
+    "B": "arsenal:gun_barrel",
+    "M": "arsenal:gun_mechanism",
+    "b": "minecraft:iron_block"
+  },
+  "pattern": [
+    "BMS",
+    " b "
+  ],
+  "result": {
+    "id": "arsenal:dragonfly"
+  }
+}
