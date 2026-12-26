@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {
+      "id": "skyshards:sky_altar"
+    },
+    "title": {
+      "translate": "advancements.skyshards.together.title"
+    },
+    "description": {
+      "translate": "advancements.skyshards.together.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "skyshards:altar"
+}

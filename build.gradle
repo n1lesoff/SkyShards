@@ -10,6 +10,24 @@ dependencies {
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 }
+loom {
+	splitEnvironmentSourceSets()
+	mods {
+		'skyshards' {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'skyshards-test'
+		enableGameTests = false
+		enableClientGameTests = true
+		eula = true
+	}
+}
 processResources {
 	inputs.property 'version', project.version
 	filesMatching('fabric.mod.json') { expand 'version': project.version }

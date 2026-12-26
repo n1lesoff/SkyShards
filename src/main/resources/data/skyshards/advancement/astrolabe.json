@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "skyshards:astrolabe"
+    },
+    "title": {
+      "translate": "advancements.skyshards.astrolabe.title"
+    },
+    "description": {
+      "translate": "advancements.skyshards.astrolabe.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "skyshards:astrolabe"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "skyshards:shard"
+}

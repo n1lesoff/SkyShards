@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "skyshards:star_shard"
+    },
+    "title": {
+      "translate": "advancements.skyshards.shard.title"
+    },
+    "description": {
+      "translate": "advancements.skyshards.shard.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "skyshards:star_shard"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "skyshards:witness"
+}

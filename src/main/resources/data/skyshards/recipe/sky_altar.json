@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "skyshards:star_shard",
+    "G": "minecraft:gold_block",
+    "D": "minecraft:polished_deepslate",
+    "A": "minecraft:amethyst_block"
+  },
+  "pattern": [
+    "SGS",
+    "DAD",
+    "DDD"
+  ],
+  "result": {
+    "id": "skyshards:sky_altar"
+  }
+}

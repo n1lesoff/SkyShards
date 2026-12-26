@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "skyshards:star_shard"
+    },
+    "title": {
+      "translate": "advancements.skyshards.root.title"
+    },
+    "description": {
+      "translate": "advancements.skyshards.root.description"
+    },
+    "frame": "task",
+    "background": "minecraft:gui/advancements/backgrounds/adventure",
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

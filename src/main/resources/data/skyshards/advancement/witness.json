@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {
+      "id": "skyshards:meteorite"
+    },
+    "title": {
+      "translate": "advancements.skyshards.witness.title"
+    },
+    "description": {
+      "translate": "advancements.skyshards.witness.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "skyshards:root"
+}

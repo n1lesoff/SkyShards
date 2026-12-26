@@ -4,9 +4,24 @@
   "version": "${version}",
   "name": "Осколки неба",
   "description": "Комета раскололась, и по ночам падают её осколки. Приключение для двоих.",
-  "authors": ["n1lesoff"],
+  "authors": [
+    "n1lesoff"
+  ],
   "license": "All-Rights-Reserved",
   "environment": "*",
-  "entrypoints": { "main": ["dev.skyshards.SkyShards"] },
-  "depends": { "fabricloader": ">=0.19.5", "minecraft": ">=26.3 <26.4", "java": ">=25", "fabric-api": "*" }
+  "entrypoints": {
+    "main": [
+      "dev.skyshards.SkyShards"
+    ],
+    "client": [
+      "dev.skyshards.client.SkyShardsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/skyshards/icon.png"
 }

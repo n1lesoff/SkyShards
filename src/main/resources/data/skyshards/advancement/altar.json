@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "skyshards:sky_altar"
+    },
+    "title": {
+      "translate": "advancements.skyshards.altar.title"
+    },
+    "description": {
+      "translate": "advancements.skyshards.altar.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "skyshards:sky_altar"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "skyshards:shard"
+}

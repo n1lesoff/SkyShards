@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "skyshards-test",
+  "version": "1.0.0",
+  "name": "Sky Shards tests",
+  "environment": "*",
+  "entrypoints": { "fabric-client-gametest": ["dev.skyshards.test.StoryTest"] },
+  "depends": { "skyshards": "*" }
+}
