@@ -93,7 +93,7 @@ public final class Starfall {
 			BlockPos column = BlockPos.containing(player.getX() + Math.cos(angle) * distance, player.getY(), player.getZ() + Math.sin(angle) * distance);
 			if (!level.isPositionEntityTicking(column)) continue;
 			BlockPos ground = level.getHeightmapPos(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, column);
-			if (ground.getY() <= level.getMinY() + 8 || !level.getFluidState(ground.below()).isEmpty()) continue;
+			if (ground.getY() <= level.getMinY() + 2 || !level.getFluidState(ground.below()).isEmpty()) continue;
 			if (level.hasNearbyAlivePlayer(ground.getX(), ground.getY(), ground.getZ(), 18) || nearBuilding(level, ground)) continue;
 			return ground;
 		}

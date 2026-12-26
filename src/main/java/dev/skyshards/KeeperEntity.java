@@ -39,7 +39,7 @@ public class KeeperEntity extends Monster {
 	private static final double BASE_HEALTH = 220, HEALTH_PER_FRIEND = 140;
 
 	private final ServerBossEvent bar = new ServerBossEvent(getUUID(), Component.translatable("entity.skyshards.keeper"), BossEvent.BossBarColor.BLUE, BossEvent.BossBarOverlay.NOTCHED_10);
-	private int cooldown = 60, lonely, lastAttack;
+	private int cooldown = 60, lonely, lastAttack, lastRanged;
 	private Vec3 aim = Vec3.ZERO;
 	/** Сколько тиков идёт текущая атака. Считается и на клиенте, для анимации. */
 	public int attackTime;
@@ -156,8 +156,13 @@ public class KeeperEntity extends Monster {
 	}
 
 	private void choose(LivingEntity target, boolean angry) {
-		int next = distanceTo(target) < 8 && lastAttack != SLAM ? SLAM : random.nextInt(angry ? 2 : 3) == 0 ? STARS : BEAM;
-		if (next == lastAttack) next = next == BEAM ? STARS : BEAM;
+		int next;
+		if (distanceTo(target) < 8 && lastAttack != SLAM) {
+			next = SLAM;
+		} else {
+			next = lastRanged == BEAM ? STARS : BEAM;
+			lastRanged = next;
+		}
 		lastAttack = next;
 		setAttack(next);
 		cooldown = angry ? 18 : 38;

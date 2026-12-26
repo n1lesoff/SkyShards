@@ -20,7 +20,7 @@ import net.minecraft.world.item.component.WrittenBookContent;
 
 public class SkyShards implements ModInitializer {
 	public static final String ID = "skyshards";
-	private static final int JOURNAL_PAGES = 6;
+	public static final int JOURNAL_PAGES = 7;
 
 	public static Identifier id(String path) {
 		return Identifier.fromNamespaceAndPath(ID, path);

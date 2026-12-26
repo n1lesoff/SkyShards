@@ -40,10 +40,10 @@
   "journal.skyshards.title": "Astronomer's Journal",
   "journal.skyshards.1": "If you are reading this, the comet has returned.\n\nI watched it for forty years. Last night it broke apart, and now its shards fall every night.\n\nFind them first.",
   "journal.skyshards.2": "Chapter 1. Falling Star\n\nOne star falls every night. Go where the sky flashed.\n\nBring an iron pickaxe and a sword.",
-  "journal.skyshards.3": "Chapter 2. Tools\n\nAstrolabe: 2 shards, 2 gold ingots, a compass.\n\nSky Altar: 2 shards, a gold block, an amethyst block, 5 polished deepslate.",
-  "journal.skyshards.4": "Chapter 3. The Altar\n\nIt needs 8 shards. With a friend nearby every shard counts twice.\n\nOffer a diamond sword to a full altar.",
-  "journal.skyshards.5": "Chapter 4. The Keeper\n\nFill the altar again and touch it with the Star Blade at night.\n\nKeep moving.",
-  "journal.skyshards.6": "I never made it that far. It is too much for one.\n\nI hope there are two of you.",
+  "journal.skyshards.3": "Chapter 2. Astrolabe\n\nIt points to a fallen star.\n\nYou need:\n2 shards\n2 gold ingots\na compass",
+  "journal.skyshards.4": "Chapter 3. Sky Altar\n\nYou need:\n2 shards\na gold block\nan amethyst block\n5 polished deepslate",
+  "journal.skyshards.5": "The altar needs 8 shards. With a friend nearby every shard counts twice.\n\nOffer a diamond sword to a full altar.",
+  "journal.skyshards.6": "Chapter 4. The Keeper\n\nFill the altar again and touch it with the Star Blade at night.\n\nIt punches, fires a beam and drops stars. Keep moving.",
   "advancements.skyshards.root.title": "Sky Shards",
   "advancements.skyshards.root.description": "The comet broke apart. Read the astronomer's journal",
   "advancements.skyshards.witness.title": "Make a Wish",
@@ -59,5 +59,6 @@
   "advancements.skyshards.together.title": "Brighter Together",
   "advancements.skyshards.together.description": "Fill the altar with a friend nearby",
   "advancements.skyshards.keeper.title": "The Last Guardian",
-  "advancements.skyshards.keeper.description": "Defeat the Keeper of the Comet"
+  "advancements.skyshards.keeper.description": "Defeat the Keeper of the Comet",
+  "journal.skyshards.7": "I never made it that far. It is too much for one.\n\nI hope there are two of you."
 }
