@@ -49,7 +49,6 @@ public class StoryTest implements FabricClientGameTest {
 	public void runTest(ClientGameTestContext context) {
 		context.runOnClient(mc -> {
 			mc.options.renderDistance().set(8);
-			mc.options.hideGui = false;
 		});
 		try (TestSingleplayerContext world = context.worldBuilder().create()) {
 			TestServerContext server = world.getServer();
