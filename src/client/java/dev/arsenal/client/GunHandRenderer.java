@@ -42,8 +42,8 @@ public final class GunHandRenderer {
 
 		pose.pushPose();
 		float x = Mth.lerp(aim, (pistol ? 0.24f : 0.27f) * side, 0), y = Mth.lerp(aim, pistol ? -0.27f : -0.30f, -(gun.sightY - gun.gripY) * UNIT);
-		float z = Mth.lerp(aim, pistol ? -0.62f : -0.50f, pistol ? -0.66f : -0.40f);
-		if (gun.shell != null && gun.muzzleZ > -14 && gun.gripZ < 8) z -= 0.12f;
+		float stock = Mth.clamp((gun.rearZ - gun.gripZ) * UNIT - 0.03f, 0.31f, 0.5f);       // приклад остаётся за камерой
+		float z = pistol ? -0.62f - 0.04f * aim : -stock;
 		pose.translate(x, y - hidden * 0.7f, z);
 		pose.translate(-0.05f * sprint * side, -0.05f * sprint - 0.07f * reload, 0.05f * sprint + kick * (0.055f - 0.02f * aim));
 		rotate(pose, kick * (4.5f - 2.8f * aim) - 30 * hidden - 14 * sprint + 16 * reload, side * (Mth.lerp(aim, 3.5f, 0) + 34 * sprint + 10 * reload), side * (-26 * reload + 6 * sprint));

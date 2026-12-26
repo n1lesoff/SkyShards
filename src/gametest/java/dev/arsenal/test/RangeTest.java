@@ -43,7 +43,7 @@ public class RangeTest implements FabricClientGameTest {
 	private int bx, by, bz;
 
 	private void view(TestServerContext server, ClientGameTestContext context, double x, double y, double z, double tx, double ty, double tz) {
-		server.runCommand(String.format(Locale.ROOT, "tp @p %.2f %.2f %.2f facing %.2f %.2f %.2f", bx + x, by + y, bz + z, bx + tx, by + ty, bz + tz));
+		server.runCommand(String.format(Locale.ROOT, "tp @p %.2f %.2f %.2f facing %.2f %.2f %.2f", bx + x, by + y, bz + z, bx + tx, by + ty - 1.62, bz + tz));    // команда целит от ног, а не от глаз
 		context.waitTicks(5);
 	}
 
@@ -118,7 +118,7 @@ public class RangeTest implements FabricClientGameTest {
 			give(server, context, Gun.SPARROW);
 			context.getInput().holdKey(o -> o.keyAttack);
 			context.waitTicks(1);
-			context.takeScreenshot("shot_sparrow");
+			context.takeScreenshot("fire_sparrow");
 			context.waitTicks(5);
 			context.getInput().releaseKey(o -> o.keyAttack);
 			context.waitTicks(5);
