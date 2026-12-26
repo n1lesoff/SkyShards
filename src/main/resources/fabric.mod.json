@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "skyshards",
+  "version": "${version}",
+  "name": "Осколки неба",
+  "description": "Комета раскололась, и по ночам падают её осколки. Приключение для двоих.",
+  "authors": ["n1lesoff"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.skyshards.SkyShards"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": ">=26.3 <26.4", "java": ">=25", "fabric-api": "*" }
+}
