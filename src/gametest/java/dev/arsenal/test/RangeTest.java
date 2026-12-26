@@ -158,6 +158,7 @@ public class RangeTest implements FabricClientGameTest {
 			});
 
 			// следы пуль видны вдали
+			server.runCommand("time set 18000");
 			view(server, context, 0.5, 0, 0.5, 30.5, 3.5, 40);
 			give(server, context, Gun.BLIZZARD);
 			context.getInput().holdKey(o -> o.keyAttack);
@@ -167,6 +168,14 @@ public class RangeTest implements FabricClientGameTest {
 			}
 			context.getInput().releaseKey(o -> o.keyAttack);
 			view(server, context, 0.5, 0, 0.5, 0.5, 1.0, 10.5);
+			server.runOnServer(s -> {
+				for (int i = 0; i < 6; i++) {
+					dev.arsenal.Net.send(player(s), dev.arsenal.Net.Tracer.of(new net.minecraft.world.phys.Vec3(bx - 30 - i * 6, by + 1 + i * 0.4, bz + 9), new net.minecraft.world.phys.Vec3(bx + 60, by + 1 + i * 0.4, bz + 9)));
+				}
+			});
+			context.waitTicks(2);
+			context.takeScreenshot("trace_side");
+			server.runCommand("time set 1000");
 
 			// дробовик: по одному
 			give(server, context, Gun.BISON);
