@@ -70,8 +70,8 @@ public class MeteorEntity extends Entity {
 		double t = Math.min(1, tickCount / (double) flight);
 		setPos(start.lerp(end, t));
 		boolean small = isSmall();
-		trail(level, ParticleTypes.END_ROD, small ? 2 : 6, small ? 0.1 : 0.45);
-		trail(level, ParticleTypes.SOUL_FIRE_FLAME, small ? 2 : 6, small ? 0.1 : 0.4);
+		trail(level, ParticleTypes.END_ROD, small ? 2 : 5, small ? 0.1 : 0.4);
+		trail(level, ParticleTypes.SOUL_FIRE_FLAME, small ? 2 : 7, small ? 0.1 : 0.7);
 		if (!small) {
 			trail(level, ParticleTypes.CAMPFIRE_SIGNAL_SMOKE, 1, 0.3);
 			if (tickCount % 8 == 0) level.playSound(null, blockPosition(), SoundEvents.BREEZE_SHOOT, SoundSource.AMBIENT, 6f, 0.5f);
@@ -90,7 +90,11 @@ public class MeteorEntity extends Entity {
 	}
 
 	private void trail(ServerLevel level, ParticleOptions particle, int count, double spread) {
-		level.sendParticles(particle, true, true, getX(), getY() + 0.6, getZ(), count, spread, spread, spread, 0.02);
+		Vec3 step = end.subtract(start).scale(1.0 / flight);
+		// между тиками звезда пролетает пару блоков, поэтому след заполняется в три приёма
+		for (int i = 0; i < 3; i++) {
+			level.sendParticles(particle, true, true, getX() - step.x * i / 3, getY() + 0.6 - step.y * i / 3, getZ() - step.z * i / 3, count, spread, spread, spread, 0.02);
+		}
 	}
 
 	private void smallImpact(ServerLevel level) {

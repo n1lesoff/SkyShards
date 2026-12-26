@@ -160,7 +160,7 @@ public class StoryTest implements FabricClientGameTest {
 			server.runCommand("effect give @p resistance infinite 4 true");
 			BlockPos target = new BlockPos(bx, by, bz + 34);
 			server.runOnServer(s -> Starfall.launchAt(s.overworld(), target, player(s).position(), false));
-			view(server, context, bx + 0.5, by + 1, bz + 1.5, bx + 0.5, by + 22, bz + 30.5);
+			view(server, context, bx + 0.5, by + 1, bz + 1.5, bx + 0.5, by + 27, bz + 27.5);
 			context.waitTicks(35);
 			context.takeScreenshot("meteor_flight");
 			context.waitTicks(70);

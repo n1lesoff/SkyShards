@@ -102,6 +102,7 @@ public class KeeperEntity extends Monster {
 	public void tick() {
 		super.tick();
 		if (attack() != NONE) attackTime++;
+		if (!level().isClientSide()) bar.setProgress(Math.clamp(getHealth() / getMaxHealth(), 0f, 1f));
 		if (level().isClientSide() && random.nextInt(2) == 0) {
 			level().addParticle(ParticleTypes.END_ROD, getRandomX(0.7), getY() + random.nextDouble() * 1.2, getRandomZ(0.7), 0, -0.04, 0);
 		}
@@ -110,7 +111,6 @@ public class KeeperEntity extends Monster {
 	@Override
 	protected void customServerAiStep(ServerLevel level) {
 		super.customServerAiStep(level);
-		bar.setProgress(getHealth() / getMaxHealth());
 		boolean angry = getHealth() < getMaxHealth() / 2;
 		if (angry && bar.getColor() != BossEvent.BossBarColor.PURPLE) {
 			bar.setColor(BossEvent.BossBarColor.PURPLE);
