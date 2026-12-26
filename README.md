@@ -9,7 +9,7 @@
 ## Установка
 
 1. Fabric Loader 0.20.1 или новее для Minecraft 26.3.
-2. В папку `mods`: [Fabric API](https://modrinth.com/mod/fabric-api) для 26.3 и `skyshards-*.jar` из раздела Releases.
+2. В папку `mods`: [Fabric API](https://modrinth.com/mod/fabric-api) для 26.3 и `skyshards-*.jar` из ветки [ci-results](../../tree/ci-results).
 3. Мод нужен обоим игрокам (и серверу, если играете на нём).
 
 ## Команды для проверки (нужны читы)
