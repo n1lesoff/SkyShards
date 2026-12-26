@@ -42,6 +42,10 @@ public final class GunHandRenderer {
 
 		pose.pushPose();
 		float x = Mth.lerp(aim, (pistol ? 0.24f : 0.27f) * side, 0), y = Mth.lerp(aim, pistol ? -0.27f : -0.30f, -(gun.sightY - gun.gripY) * UNIT);
+		if (gun == Gun.PORCUPINE) {                                        // широкая установка, иначе закрывает пол-экрана
+			x += 0.12f * side * (1 - aim);
+			y -= 0.13f * (1 - aim);
+		}
 		float stock = Mth.clamp((gun.rearZ - gun.gripZ) * UNIT - 0.03f, 0.31f, 0.5f);       // приклад остаётся за камерой
 		float z = pistol ? -0.62f - 0.04f * aim : -stock;
 		pose.translate(x, y - hidden * 0.7f, z);

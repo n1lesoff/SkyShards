@@ -157,6 +157,17 @@ public class RangeTest implements FabricClientGameTest {
 				check(Shooting.count(player(s), ModItems.AMMO_RIFLE) == 0, "ammo consumed");
 			});
 
+			// следы пуль видны вдали
+			view(server, context, 0.5, 0, 0.5, 30.5, 3.5, 40);
+			give(server, context, Gun.BLIZZARD);
+			context.getInput().holdKey(o -> o.keyAttack);
+			for (int i = 0; i < 4; i++) {
+				context.waitTicks(3);
+				context.takeScreenshot("trace_" + i);
+			}
+			context.getInput().releaseKey(o -> o.keyAttack);
+			view(server, context, 0.5, 0, 0.5, 0.5, 1.0, 10.5);
+
 			// дробовик: по одному
 			give(server, context, Gun.BISON);
 			server.runOnServer(s -> {
@@ -235,7 +246,7 @@ public class RangeTest implements FabricClientGameTest {
 			server.runOnServer(s -> check(shells(s) == 1, "frag grenade does not explode on impact"));
 			context.waitTicks(40);
 			server.runOnServer(s -> check(shells(s) == 0, "frag grenade explodes by fuse"));
-			toss.accept(ShellEntity.Kind.SMOKE);
+			server.runOnServer(s -> ShellEntity.launch(s.overworld(), player(s), ShellEntity.Kind.SMOKE, player(s).position().add(0, 1, 9), new net.minecraft.world.phys.Vec3(0, -0.2, 0)));
 			context.waitTicks(45);
 			server.runOnServer(s -> {
 				check(shells(s) == 1, "smoke grenade is working");

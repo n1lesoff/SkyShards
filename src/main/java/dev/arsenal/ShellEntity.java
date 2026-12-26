@@ -261,8 +261,8 @@ public class ShellEntity extends Projectile {
 		}
 		double grow = Math.min(1, (SMOKE_TIME - smoking) / 40.0) * SMOKE_RADIUS;
 		if (smoking > 60) {
-			level.sendParticles(ParticleTypes.CAMPFIRE_COSY_SMOKE, true, true, getX(), getY() + 1.2, getZ(), 7, grow * 0.45, 0.8, grow * 0.45, 0.004);
-			level.sendParticles(ParticleTypes.CLOUD, true, true, getX(), getY() + 1, getZ(), 5, grow * 0.45, 0.7, grow * 0.45, 0.01);
+			level.sendParticles(ParticleTypes.CAMPFIRE_COSY_SMOKE, true, true, getX(), getY() + 1.4, getZ(), 9, grow * 0.45, 0.9, grow * 0.45, 0.004);
+			level.sendParticles(ParticleTypes.CLOUD, true, true, getX(), getY() + 1.2, getZ(), 8, grow * 0.45, 0.9, grow * 0.45, 0.01);
 		}
 		if (smoking % 10 != 0) return;
 		// мобы не видят сквозь дым
