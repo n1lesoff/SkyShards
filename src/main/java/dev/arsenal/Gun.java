@@ -22,7 +22,7 @@ public enum Gun {
 	RAM("ram", Mode.SEMI, 0.0f, 20.0f, 1, 60, 1.5f, 0.2f, 5.0f, 1.4f, 1, 0, () -> ModItems.ROCKET, 8.0f, ShellEntity.Kind.ROCKET, Mechanism.TUBE, 10.0f, -16.0f, 15.0f, 3.4f, 3.0f, 4.6f, 10.6f, 30.6f),
 	PORCUPINE("porcupine", Mode.AUTO, 0.0f, 7.0f, 4, 84, 2.2f, 0.9f, 2.4f, 1.5f, 1, 0, () -> ModItems.MINI_ROCKET, 7.0f, ShellEntity.Kind.MINI_ROCKET, Mechanism.TUBE, 10.0f, -13.0f, 16.56f, 2.6f, 5.0f, 3.6f, -5.2f, 18.6f),
 	OWL("owl", Mode.SEMI, 0.0f, 9.0f, 6, 70, 1.6f, 0.6f, 3.0f, 1.25f, 1, 0, () -> ModItems.GRENADE_ROUND, 5.0f, ShellEntity.Kind.GRENADE, Mechanism.REVOLVER, 10.6f, -11.0f, 16.0f, 4.0f, 16.0f, 6.4f, -4.6f, 26.0f),
-	FLARE("flare", Mode.SEMI, 0.0f, 10.0f, 1, 30, 0.8f, 0.3f, 2.2f, 1.15f, 1, 0, () -> ModItems.FLARE_ROUND, 5.0f, ShellEntity.Kind.FLARE, Mechanism.BREAK, 10.4f, -1.6f, 12.8f, 4.6f, 13.4f, 5.8f, 12.6f, 14.4f);
+	FLARE("flare", Mode.SEMI, 0.0f, 10.0f, 1, 30, 0.8f, 0.3f, 2.2f, 1.15f, 1, 0, () -> ModItems.FLARE_ROUND, 5.0f, ShellEntity.Kind.FLARE, Mechanism.BREAK, 10.4f, -1.6f, 13.3f, 4.6f, 13.4f, 5.8f, 12.6f, 14.4f);
 
 	public enum Mode { SEMI, AUTO, BOLT, PUMP }
 

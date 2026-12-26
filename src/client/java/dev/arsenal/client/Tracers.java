@@ -14,7 +14,7 @@ import net.minecraft.world.phys.Vec3;
 
 /** Светящиеся следы пуль. */
 final class Tracers {
-	private static final float SPEED = 55, LENGTH = 9;
+	private static final float SPEED = 26, LENGTH = 7;
 	private static final List<Tracer> ALL = new ArrayList<>();
 
 	private static final class Tracer {

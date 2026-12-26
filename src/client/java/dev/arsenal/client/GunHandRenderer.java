@@ -38,7 +38,7 @@ public final class GunHandRenderer {
 		Minecraft mc = Minecraft.getInstance();
 		float aim = GunClient.aim(partial), kick = GunClient.kick(partial), sprint = GunClient.sprint(partial), t = GunClient.reload(partial);
 		float reload = t < 0 ? 0 : ramp(t, 0, 0.18f) * (1 - ramp(t, 0.82f, 1));
-		boolean pistol = gun.gripZ - gun.muzzleZ < 21 && gun.shell == null;
+		boolean pistol = gun.rearZ - gun.gripZ < 6 && gun.gripZ - gun.muzzleZ < 21;
 
 		pose.pushPose();
 		float x = Mth.lerp(aim, (pistol ? 0.24f : 0.27f) * side, 0), y = Mth.lerp(aim, pistol ? -0.27f : -0.30f, -(gun.sightY - gun.gripY) * UNIT);

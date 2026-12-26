@@ -21,10 +21,12 @@ jobs:
       - name: Запуск сервера 26.3
         run: |
           mkdir -p run && echo eula=true > run/eula.txt
+          git fetch -q --depth 1 origin ci-results && mkdir -p run/mods && git show FETCH_HEAD:skyshards-0.1.0.jar > run/mods/skyshards.jar
           (sleep 150; echo stop) | timeout 400 gradle runServer --console=plain > server.log 2>&1 || true
-          grep -E "ERROR|Exception|arsenal|Done \(" server.log | head -60
+          grep -E "ERROR|Exception|arsenal|skyshards|Done \(" server.log | head -60
           grep -q "Done (" server.log
           ! grep -iE "ERROR.*arsenal|arsenal.*(error|couldn't|failed)" server.log
+      - run: rm -rf run/mods
       - name: Стрельбище в игре
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri mesa-vulkan-drivers >/dev/null

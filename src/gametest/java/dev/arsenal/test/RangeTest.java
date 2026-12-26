@@ -119,7 +119,9 @@ public class RangeTest implements FabricClientGameTest {
 			context.getInput().holdKey(o -> o.keyAttack);
 			context.waitTicks(1);
 			context.takeScreenshot("fire_sparrow");
-			context.waitTicks(5);
+			context.waitTicks(1);
+			context.takeScreenshot("tracer");
+			context.waitTicks(4);
 			context.getInput().releaseKey(o -> o.keyAttack);
 			context.waitTicks(5);
 			server.runOnServer(s -> {
@@ -234,7 +236,14 @@ public class RangeTest implements FabricClientGameTest {
 			context.waitTicks(40);
 			server.runOnServer(s -> check(shells(s) == 0, "frag grenade explodes by fuse"));
 			toss.accept(ShellEntity.Kind.SMOKE);
-			context.waitTicks(100);
+			context.waitTicks(45);
+			server.runOnServer(s -> {
+				check(shells(s) == 1, "smoke grenade is working");
+				var e = s.overworld().getEntitiesOfClass(ShellEntity.class, new AABB(new BlockPos(bx, by, bz)).inflate(100)).getFirst();
+				System.out.println("[arsenal-test] smoke at " + e.position().subtract(bx, by, bz) + " age " + e.tickCount);
+			});
+			context.takeScreenshot("smoke_early");
+			context.waitTicks(60);
 			context.takeScreenshot("smoke");
 			toss.accept(ShellEntity.Kind.FIRE);
 			context.waitTicks(25);
